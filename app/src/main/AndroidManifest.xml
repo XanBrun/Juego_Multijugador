@@ -11,9 +11,7 @@
     <uses-permission android:name="android.permission.CHANGE_WIFI_STATE" />
     <uses-permission android:name="android.permission.ACCESS_FINE_LOCATION" />
     <!-- NEARBY_WIFI_DEVICES es necesario para Android 13+ y requiere 'uses-sdk' -->
-    <uses-permission
-        android:name="android.permission.NEARBY_WIFI_DEVICES"
-        android:uses-sdk-library-since="31"
+    <uses-permission android:name="android.permission.NEARBY_WIFI_DEVICES"
         tools:ignore="MinSdk" />
 
     <!-- Permisos de almacenamiento modernos (Android 13+) -->
