@@ -46,6 +46,12 @@
             </intent-filter>
         </activity>
 
+        <activity android:name=".LobbyActivity" android:theme="@style/Theme.RolMultijugador" />
+        <activity android:name=".BestiaryActivity" android:theme="@style/Theme.RolMultijugador" />
+        <activity android:name=".CharacterCreationActivity" android:theme="@style/Theme.RolMultijugador" />
+        <activity android:name=".GameActivity" android:theme="@style/Theme.RolMultijugador" />
+        <activity android:name=".StoreActivity" android:theme="@style/Theme.RolMultijugador" />
+
     </application>
 
 </manifest>

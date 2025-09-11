@@ -110,7 +110,7 @@ fun CharacterStatus(name: String, hp: Int, maxHp: Int) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(name, style = MaterialTheme.typography.titleLarge)
             LinearProgressIndicator(
-                progress = (hp.toFloat() / maxHp.toFloat()).coerceIn(0f, 1f),
+                progress = { (hp.toFloat() / maxHp.toFloat()).coerceIn(0f, 1f) },
                 modifier = Modifier.fillMaxWidth().padding(vertical = 4.dp)
             )
             Text("$hp / $maxHp HP", modifier = Modifier.align(Alignment.End))
