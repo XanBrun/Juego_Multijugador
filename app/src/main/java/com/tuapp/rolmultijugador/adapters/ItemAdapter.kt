@@ -1,13 +1,13 @@
 
-package com.rolmultijugador.adapters
+package com.tuapp.rolmultijugador.adapters
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.rolmultijugador.R
-import com.rolmultijugador.models.Item
+import com.tuapp.rolmultijugador.R
+import com.tuapp.rolmultijugador.models.Item
 
 class ItemAdapter(private val items: List<Item>) : RecyclerView.Adapter<ItemAdapter.ItemViewHolder>() {
     class ItemViewHolder(view: View) : RecyclerView.ViewHolder(view) {

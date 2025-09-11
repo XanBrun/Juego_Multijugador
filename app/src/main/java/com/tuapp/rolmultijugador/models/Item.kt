@@ -1,5 +1,5 @@
 
-package com.rolmultijugador.models
+package com.tuapp.rolmultijugador.models
 
 import org.json.JSONArray
 import org.json.JSONObject

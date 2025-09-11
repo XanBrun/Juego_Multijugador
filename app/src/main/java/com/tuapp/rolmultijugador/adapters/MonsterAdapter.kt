@@ -1,13 +1,13 @@
 
-package com.rolmultijugador.adapters
+package com.tuapp.rolmultijugador.adapters
 
 import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.TextView
 import androidx.recyclerview.widget.RecyclerView
-import com.rolmultijugador.R
-import com.rolmultijugador.models.Monster
+import com.tuapp.rolmultijugador.R
+import com.tuapp.rolmultijugador.models.Monster
 
 class MonsterAdapter(private val monsters: List<Monster>) : RecyclerView.Adapter<MonsterAdapter.MonsterViewHolder>() {
     class MonsterViewHolder(view: View) : RecyclerView.ViewHolder(view) {
