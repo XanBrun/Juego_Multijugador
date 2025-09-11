@@ -61,7 +61,7 @@ fun MonsterCard(monster: Monster) {
         Column(modifier = Modifier.padding(16.dp)) {
             Text(monster.name, style = MaterialTheme.typography.titleLarge)
             Spacer(modifier = Modifier.height(4.dp))
-            Text("HP: ${monster.hp} | Attack: ${monster.attack} | Defense: ${monster.defense}",
+            Text("HP: ${monster.hp} | Attack: ${monster.attack}",
                 style = MaterialTheme.typography.bodyMedium)
         }
     }

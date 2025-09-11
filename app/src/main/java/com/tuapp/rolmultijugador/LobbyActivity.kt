@@ -81,7 +81,11 @@ class LobbyActivity : ComponentActivity() {
                 super.onStarted(reservation)
                 hotspotReservation = reservation
                 val config = reservation.wifiConfiguration
-                hotspotStatus.value = "Hotspot Active!\nSSID: ${config.SSID}\nPassword: ${config.preSharedKey}"
+                config?.let {
+                    hotspotStatus.value = "Hotspot Active!\nSSID: ${it.SSID}\nPassword: ${it.preSharedKey}"
+                } ?: run {
+                    hotspotStatus.value = "Hotspot active, but could not get configuration."
+                }
             }
 
             override fun onStopped() {
@@ -102,7 +106,7 @@ class LobbyActivity : ComponentActivity() {
     }
 }
 
-@OptIn(ExperimentalMaterial3ai::class)
+@OptIn(ExperimentalMaterial3Api::class)
 @Composable
 fun LobbyScreen(
     statusText: String,
