@@ -39,6 +39,10 @@
             </intent-filter>
         </activity>
 
+        <activity
+            android:name="com.rolmultijugador.LobbyActivity"
+            android:label="Lobby" />
+
     </application>
 
 </manifest>
